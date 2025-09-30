@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bárbara Portfólio - Desenvolvimento Web</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container text-center">
+            <h1><i class="fas fa-code"></i>Bárbara Dias</h1>
+            <p class="lead">Portfólio de Sites</p>
+            <div class="mt-4">
+                <span class="badge bg-light text-dark me-2">HTML</span>
+                <span class="badge bg-light text-dark me-2">CSS</span>
+                <span class="badge bg-light text-dark me-2">PHP</span>
+                <span class="badge bg-light text-dark me-2">JavaScript</span>
+                <span class="badge bg-light text-dark me-2">Bootstrap</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <div class="container">
+        <div class="stats-section">
+            <div class="row">
+                <div class="col-md-3 stat-item">
+                    <div class="stat-number">4+</div>
+                    <div class="stat-label">Projetos</div>
+                </div>
+                <div class="col-md-3 stat-item">
+                    <div class="stat-number">5+</div>
+                    <div class="stat-label">Tecnologias</div>
+                </div>
+                <div class="col-md-3 stat-item">
+                    <div class="stat-number">4+</div>
+                    <div class="stat-label">Horas de Código</div>
+                </div>
+                <div class="col-md-3 stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Dedicação</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Projects Section -->
+    <div class="container mb-5">
+        <h2 class="section-title"><i class="fas fa-folder-open"></i> Meus Projetos</h2>
+
+        <div class="row g-4 mt-3">
+            <div class="col-md-6 col-lg-4">
+                <div class="card project-card">
+                    <div class="card-img-top">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Academia FIT-CLASS</h5>
+                        <p class="card-text">Transforme seu corpo e sua mente com treinos personalizados, acompanhamento profissional e uma estrutura completa para todas as modalidades.</p>
+                        <div class="mb-3">
+                            <span class="badge-custom">HTML</span>
+                            <span class="badge-custom">CSS</span>
+                        </div>
+                        <button class="btn btn-detalhes" data-bs-toggle="modal" data-bs-target="#modal2">
+                            Ver Detalhes <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card project-card">
+                    <div class="card-img-top">
+                        <i class="fas fa-images"></i>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Maternity Baby</h5>
+                        <p class="card-text">Um espaço feito com carinho para acompanhar cada momento especial da gestação até a chegada do bebê.</p>
+                        <div class="mb-3">
+                            <span class="badge-custom">HTML</span>
+                            <span class="badge-custom">CSS</span>
+                        </div>
+                        <button class="btn btn-detalhes" data-bs-toggle="modal" data-bs-target="#modal3">
+                            Ver Detalhes <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal2" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="fas fa-envelope"></i>Academia FIT-CLASS</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <h6 class="fw-bold">Descrição:</h6>
+                    <p>Nossa academia foi criada para ajudar você a alcançar seus objetivos de forma saudável e motivadora. Contamos com equipamentos modernos, treinos personalizados, aulas dinâmicas e profissionais qualificados para acompanhar cada etapa da sua evolução. Seja para emagrecimento, ganho de massa, condicionamento físico ou qualidade de vida, aqui você encontra o ambiente ideal para treinar e se superar todos os dias.</p>
+
+                    <h6 class="fw-bold mt-3">Tecnologias Utilizadas:</h6>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                    </ul>
+
+
+
+                    <div class="alert alert-info mt-3">
+                        <i class="fas fa-info-circle"></i> <strong>Academia:</strong> Academia - Site sobre funcionarios e funcionalidades da nossa Academia.
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <a href="https://barbaradias02.github.io/AcademiaFitClass/" target="_blank" class="btn btn-detalhes me-2">
+                        <i class="fas fa-external-link-alt"></i> Acessar Projeto
+                    </a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal3" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="fas fa-images"></i>Maternity Baby</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <h6 class="fw-bold">Descrição:</h6>
+                    <p>Nosso site de maternity foi criado para apoiar e inspirar gestantes e mamães em todas as fases da maternidade. Aqui você encontra informações, dicas, produtos e conteúdos exclusivos que vão tornar essa jornada ainda mais leve, segura e cheia de amor.</p>
+
+                    <h6 class="fw-bold mt-3">Tecnologias Utilizadas:</h6>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                    </ul>
+
+                    <div class="alert alert-info mt-3">
+                        <i class="fas fa-info-circle"></i> <strong>Maternity:</strong>Conheça nós
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <a href="https://barbaradias02.github.io/Maternity-Baby/" target="_blank" class="btn btn-detalhes me-2">
+                        <i class="fas fa-external-link-alt"></i> Acessar Projeto
+                    </a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2025 Bárbara Dias. Desenvolvido durante o
+                curso.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
